@@ -1,4 +1,4 @@
-const CACHE = 'veronka-v5';
+const CACHE = 'veronka-v6';
 const FILES = ['./', './index.html', './manifest.json', './icon-180.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));

@@ -44,10 +44,11 @@
       background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
       padding:16px;margin-bottom:12px;box-shadow:var(--shadow-sm);
       transition:box-shadow 0.2s var(--ease), transform 0.2s var(--ease);
+      overflow:hidden;
     }
-    .tab-content{display:none;animation:fadeIn 0.25s var(--ease)}
+    .tab-content{display:none;animation:fadeIn 0.25s var(--ease);overflow:hidden}
     .tab-content.active{display:block}
-    @keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
     label{display:flex;flex-direction:column;gap:5px;font-size:12px;color:var(--muted);
           font-weight:500;min-width:0}
     input,select,button{
@@ -70,10 +71,10 @@
     button.secondary{background:var(--accent-soft);color:var(--accent-dark)}
     button.secondary:active{background:#EFD6DF}
     button.danger{background:transparent;color:var(--danger);border:1px solid var(--border);padding:8px 12px}
-    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:end}
+    .form-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:end}
     .form-grid .full{grid-column:1/-1}
     @media(min-width:480px){.form-grid{grid-template-columns:repeat(3,1fr)}.form-grid .full{grid-column:auto}}
-    .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .stats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
     .stat{
       background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
       padding:14px;min-width:0;box-shadow:var(--shadow-sm);
@@ -119,18 +120,18 @@
     .tab svg{width:22px;height:22px;transition:transform 0.2s var(--ease)}
     .tab.active svg{transform:scale(1.05)}
     .cal-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
-    .cal-head h3{margin:0;font-size:17px;font-weight:600;text-transform:capitalize;letter-spacing:-0.02em}
+    .cal-head h3{margin:0;font-size:17px;font-weight:600;text-transform:capitalize;letter-spacing:-0.02em;flex:1;text-align:center;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
     .cal-nav{
       background:var(--accent-soft);color:var(--accent-dark);
       width:36px;height:36px;min-height:0;padding:0;border-radius:10px;
       font-size:18px;line-height:1;display:flex;align-items:center;justify-content:center;
     }
     .cal-nav:active{background:#EFD6DF}
-    .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+    .cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;min-width:0}
     .cal-dow{font-size:11px;color:var(--muted);text-align:center;padding:6px 0;
              font-weight:600;text-transform:uppercase;letter-spacing:0.04em}
     .cal-day{
-      aspect-ratio:1;display:flex;align-items:center;justify-content:center;
+      aspect-ratio:1;min-width:0;min-height:0;display:flex;align-items:center;justify-content:center;
       font-size:13px;border-radius:10px;color:var(--text);
       cursor:pointer;user-select:none;position:relative;
       transition:background 0.15s var(--ease), transform 0.1s var(--ease);
@@ -149,8 +150,8 @@
       transition:background 0.15s var(--ease), box-shadow 0.15s var(--ease);
     }
     .segmented button.active{background:#fff;color:var(--text);box-shadow:0 1px 2px rgba(0,0,0,0.06)}
-    .chart{display:flex;align-items:flex-end;gap:4px;height:200px;padding:0 2px}
-    .bar-wrap{flex:1;height:100%;display:flex;flex-direction:column;min-width:0}
+    .chart{display:flex;align-items:flex-end;gap:4px;height:200px;padding:0 2px;overflow:hidden}
+    .bar-wrap{flex:1;height:100%;display:flex;flex-direction:column;min-width:0;overflow:hidden}
     .bar-track{flex:1;display:flex;align-items:flex-end;min-height:0}
     .bar{
       width:100%;background:var(--accent);border-radius:4px 4px 0 0;min-height:2px;

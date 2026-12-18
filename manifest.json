@@ -1,11 +1,11 @@
 {
-  "name": "Учёт смен",
-  "short_name": "Смены",
+  "name": "Для Вероньки",
+  "short_name": "Для Вероньки",
   "start_url": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f5f7fb",
-  "theme_color": "#2563eb",
+  "background_color": "#F8F6F2",
+  "theme_color": "#7A8B5A",
   "lang": "ru",
   "icons": [
     { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
